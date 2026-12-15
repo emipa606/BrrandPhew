@@ -1,5 +1,8 @@
 # Changelog for BrrandPhew
 
+1.7.1 - Corrected erroneous automatic translations and reviewed available historical translations
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 Used DeepL to update translations for ChineseSimplified, French, German
 
